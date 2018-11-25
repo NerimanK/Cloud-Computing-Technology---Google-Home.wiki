@@ -1,0 +1,6 @@
+# Überblick
+In diesem Kapitel wird beschrieben was Google Home ist. Dabei wird auf die Funktion und Benutzung eingegangen. In den folgend wird auf das Framework Dialogflow eingegangen. Da-bei sollen die Funktion und der Aufbau von Dialogflow beschrieben werden. Anschließend werden Actions, Intents und Entitys näher beschrieben.
+
+# Was ist Google Home?
+
+Google Home ist ein Sprachgesteuerter Lautsprecher. Dabei benutzt das Gerät den Sprach-dienst Google Assistant. Dem Sprachassistenten, Google Home, werden Fragen gestellt, welche von diesem beantwortet werden. Das System startet mit „Ok Google“ oder durch das Berühren auf das Gerät. Daraufhin werden die LED´s auf der Oberfläche aufgeleuchtet, die für das War-ten auf ein Sprachbefehl signalisieren. Der Befehl wird an den Google Server gesendet und wei-terverarbeitet.  Je öfter Google Home verwendet wird, desto schneller lernt es die Sprachge-wohnheit, das Vokabular und die persönlichen Präferenzen des Benutzers. Mit dem Gerät kann der Benutzer Medien ansehen oder anhören, Fernseher und Boxen steuern, Tag planen, Aufga-ben erledigen, Aufgaben verwalten, Aufgaben erledigen und Smart Home steuern.
