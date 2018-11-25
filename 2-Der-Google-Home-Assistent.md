@@ -9,4 +9,4 @@ Google Home ist ein Sprachgesteuerter Lautsprecher. Dabei benutzt das Gerät den
 
 
 
-Die Daten aus dem Gespräch werden zum Nutzer Assistant-Interaktion auf den Servern, die sich in Rechenzentren befinden gespeichert. Die Daten sind so lange gespeichert, bis der Nut-zer die Entscheidung trifft, unter mein „Meine Aktivitäten“ die Daten zu löschen. Das Gerät speichert keine Gespräche auf, bis das Hotword „OK Google“ ausgesprochen wird
+Die Daten aus dem Gespräch werden zum Nutzer Assistant-Interaktion auf den Servern, die sich in Rechenzentren befinden gespeichert. Die Daten sind so lange gespeichert, bis der Nut-zer die Entscheidung trifft, unter mein „Meine Aktivitäten“ die Daten zu löschen. Das Gerät speichert keine Gespräche auf, bis das Hotword „OK Google“ ausgesprochen wird.
