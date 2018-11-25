@@ -3,7 +3,7 @@ Die Sequenzielle Struktur spielt eine wichtige Rolle bei der Datenanalyse. Um di
 Für das maschinelle Lernen werden zum Modellieren sequenzieller Strukturen, Markov-Ketten verwendet. Die Eigenschaft der Markov-Kette ist, dass er statistische Aussagen über den aktuellen und zukünftigen Zustand auf Basis der zurück-liegenden Zustände machen kann. In diesem Fall sind die Sequenzdaten als „Ketten“ zu betrachten. Jeder Knoten der Kette ist von dem vorherigen Knoten abhängig, dadurch wird der Kenntnisstand nicht gelöscht und wird fortgeführt. Die folgende Abbildung stellt eine Markov-Kette dar.
 
 
-![](https://www.instagram.com/p/BpFp5bpiEO1/)
+
 
 
 
