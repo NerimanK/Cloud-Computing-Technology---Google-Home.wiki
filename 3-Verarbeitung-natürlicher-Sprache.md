@@ -1,1 +1,1 @@
-  
+  Dieses Kapitel befasst sich mit der Verarbeitung natürlicher Sprache.
