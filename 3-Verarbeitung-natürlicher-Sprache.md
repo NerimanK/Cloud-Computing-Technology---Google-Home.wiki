@@ -5,6 +5,7 @@ Für das maschinelle Lernen werden zum Modellieren sequenzieller Strukturen, Mar
 Diese Kettenstruktur verwendet RNN bei seinem Modell. Wie auch der Name „re-kurrente“ schon sagt, arbeiten rekurrente neuronale Netze in einer Art „Schleife“. Die Abbildung(5) zeigt, wie sich der Zustand verändert, wenn ein Wort in einem Satz geschrieben wird. Wird eine Eingabe () zu einem Zeitpunkt t getätigt, aktualisiert sich der Zustandsvektor auf ht aus dem vorangegangenen Vektor (). Wird das nächste Wort in einem Satz geschrieben, wird dies von () und dem Kenntnisstand der Sequenz abhängig. In der Abbildung ist die rekurrente Struktur als eine lange Kette dargestellt. 
 
 **Textsequenzen**
+
 Die Sequenzen in NLP können Wörter sein, die ein Text oder Sätze, die ein Absatz oder Absätze oder die ein Ganzen Dokument bilden. Die Textverarbeitungsmetho-de zur Verarbeitung natürlicher Sprache würde jedes der Wörter durch eine ID darstellen. 
 “Let ́s talk about current activities concerning the HighNet project.”
 Jedes Wort dieses Satzes wird durch eine ID versehen, diese ID ist eine Zahl. In der NLP wird diese ID als ein Token-ID bezeichnet. Das Wort „Let‘s“ bekommt die Zahl 342, das Wort „talk“ die Zahl 15, das Wort „about“ die Zahl 123, die Zahlen sind in diesem Fall Beispielszahlen.
